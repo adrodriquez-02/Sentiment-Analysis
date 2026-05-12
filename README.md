@@ -1,0 +1,1 @@
+This project is a Python sentiment analysis program developed in PyCharm that analyzes text reviews and classifies them as positive, negative, or neutral. It uses VADER sentiment scoring and processes data from a CSV file. Libraries used include pandas and nltk for analysis
